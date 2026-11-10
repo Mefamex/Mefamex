@@ -92,13 +92,4 @@
         <img align="center" src="https://raw.githubusercontent.com/Mefamex/Mefamex/refs/heads/main/mefamex_logo.png" alt="mefamex_contact_anonymously" height="40">
     </a>
 </div>
-
-
-<img align="center" src="https://github-readme-stats.vercel.app/api?username=Mefamex&show_icons=true&theme=dark&border_radius=58&starting_year=2023" alt="Mefamex Github Profile Stats" />
-
-
-
-
-<img align="center" src="https://raw.githubusercontent.com/Giorgi/github-stats/master/generated/overview.svg#gh-dark-mode-only" alt="Mefamex Github Profile Stats" />
-<img align="center" src="https://raw.githubusercontent.com/Mefamex/github-stats/master/generated/languages.svg#gh-dark-mode-only" alt="Mefamex Github Profile Stats" />
 -->
