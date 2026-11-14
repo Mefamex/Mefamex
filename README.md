@@ -62,34 +62,4 @@
 <!--
                 Hey you =_=            
         Do not steal without permission, OK!
-
-
-
-
-<h2 align="center" display="flex" style="color: white; font-weight: bold">Social Media</h2>
-
-<div align="center" style="display: flex; justify-content: space-evenly; flex-direction: row; flex-wrap: wrap;">
-    <a href="https://linkedin.com/in/mefamex" target="_blank" rel="noopener noreferrer">
-        <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="mefamex_linkedin" height="50"/>
-    </a> 
-    <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-    <a href="https://instagram.com/mefamex" target="blank"  rel="noopener noreferrer">
-        <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="mefamex_instagram" height="50"/>
-    </a>
-</div>
-
-<br />
-
-<h2 align="center" display="flex" style="color: white; font-weight: bold">Contact</h2>
-
-<div align="center" style="display: flex; justify-content: space-evenly; flex-direction: row; flex-wrap: wrap;">
-    <a href="mailto:info@mefamex.com" target="_blank" rel="noopener noreferrer">
-        <img align="center" src="https://img.shields.io/badge/-Gmail-EA4335?style=for-the-badge&logo=Gmail&logoColor=white" alt="mefamex_gmail" height="50">
-    </a>
-    <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-    <a href="https://mefamex.com/contact/"  target="blank" rel="noopener noreferrer">
-        anonymously Form :
-        <img align="center" src="https://raw.githubusercontent.com/Mefamex/Mefamex/refs/heads/main/mefamex_logo.png" alt="mefamex_contact_anonymously" height="40">
-    </a>
-</div>
 -->
