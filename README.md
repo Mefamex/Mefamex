@@ -1,7 +1,7 @@
 <h1 align="center">
     MEFAMEX <br>
     <a href="https://www.mefamex.com" target="_blank" rel="noopener noreferrer">
-        <img align="center" src="https://raw.githubusercontent.com/Mefamex/Mefamex/refs/heads/main/mefamex_logo_bgb(2).png" alt="mefamex_Website" height="300" />
+        <img align="center" src="https://raw.githubusercontent.com/Mefamex/Mefamex/refs/heads/main/mefamex_logo_bgb(2).png" alt="Mefamex website" height="300" />
     </a>
 </h1>
 <blockquote><em>"Live in software (cyber ft. ai)"</em></blockquote>
@@ -17,10 +17,10 @@
 <br /><br />
 
 <div align="center">
-    <a href="https://instagram.com/mefamex" target="_blank" rel="noopener noreferrer"><img align="center" src="https://raw.githubusercontent.com/Mefamex/Mefamex/refs/heads/main/Mefamex_instagram.png" alt="mefamex_instagram" height="150" /></a>
-    <a href="https://linkedin.com/in/mefamex" target="_blank" rel="noopener noreferrer"><img align="center" src="https://raw.githubusercontent.com/Mefamex/Mefamex/refs/heads/main/Mefamex_linkedin.png" alt="mefamex_linkedin" height="150" /></a>
-    <a href="mailto:info@mefamex.com" target="_blank" rel="noopener noreferrer"><img align="center" src="https://raw.githubusercontent.com/Mefamex/Mefamex/refs/heads/main/mfmx_mail.png" alt="mefamex_mail" height="150" /></a>
-    <a href="https://www.mefamex.com/contact/" target="_blank" rel="noopener noreferrer"><img align="center" src="https://raw.githubusercontent.com/Mefamex/Mefamex/refs/heads/main/mfmx_anonymous.png" alt="mefamex_contact_anonymously" height="150" /></a>
+    <a href="https://instagram.com/mefamex" target="_blank" rel="noopener noreferrer"><img align="center" src="https://raw.githubusercontent.com/Mefamex/Mefamex/refs/heads/main/Mefamex_instagram.png" alt="Instagram" height="150" /></a>
+    <a href="https://linkedin.com/in/mefamex" target="_blank" rel="noopener noreferrer"><img align="center" src="https://raw.githubusercontent.com/Mefamex/Mefamex/refs/heads/main/Mefamex_linkedin.png" alt="LinkedIn" height="150" /></a>
+    <a href="mailto:info@mefamex.com" target="_blank" rel="noopener noreferrer"><img align="center" src="https://raw.githubusercontent.com/Mefamex/Mefamex/refs/heads/main/mfmx_mail.png" alt="Email" height="150" /></a>
+    <a href="https://www.mefamex.com/contact/" target="_blank" rel="noopener noreferrer"><img align="center" src="https://raw.githubusercontent.com/Mefamex/Mefamex/refs/heads/main/mfmx_anonymous.png" alt="Anonymous contact form" height="150" /></a>
 </div>
 
 <br /><br />
