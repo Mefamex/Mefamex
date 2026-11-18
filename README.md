@@ -1,7 +1,7 @@
 <h1 align="center">
     MEFAMEX <br>
     <a href="https://www.mefamex.com" target="_blank" rel="noopener noreferrer">
-        <img align="center" src="https://raw.githubusercontent.com/Mefamex/Mefamex/refs/heads/main/mefamex_logo_bgb(2).png" alt="Mefamex website" height="300" />
+        <img align="center" src="https://raw.githubusercontent.com/Mefamex/Mefamex/refs/heads/main/mefamex_logo_bgb%282%29.png" alt="Mefamex website" height="300" />
     </a>
 </h1>
 <blockquote><em>"Live in software (cyber ft. ai)"</em></blockquote>
